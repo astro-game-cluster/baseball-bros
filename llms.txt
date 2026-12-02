@@ -33,6 +33,7 @@ Fast-paced multiplayer IO baseball action with easy-to-learn mechanics and a foc
 - **Pinball Legends: Free Tropical Beach Pinball**: https://baseballbros.online/game/pinball-legends
 - **Puppet Hockey: Play Free Online Ice Hockey**: https://baseballbros.online/game/puppet-hockey
 - **Ragdoll Football Online: Play Free Ragdoll Soccer**: https://baseballbros.online/game/ragdoll-football-online
+- **Retro Baseball: Play Free Pixel Arcade Baseball Online**: https://baseballbros.online/game/retro-baseball
 - **Retro Football: Play Arcade American Football Online**: https://baseballbros.online/game/retro-football
 - **Rim Rebels 3v3**: https://baseballbros.online/game/rim-rebels-3v3
 - **Running Soccer: Master Control, Dodge Tackles**: https://baseballbros.online/game/running-soccer
@@ -41,6 +42,7 @@ Fast-paced multiplayer IO baseball action with easy-to-learn mechanics and a foc
 - **Soccer Challenge: Free Passing Puzzle Game**: https://baseballbros.online/game/soccer-challenge
 - **Soccer Dash**: https://baseballbros.online/game/soccer-dash
 - **Soccer Kick: Play the Free Kick Distance Game**: https://baseballbros.online/game/soccer-kick
+- **Soccer Masters Euro 2027: Play Free Arcade Soccer Online**: https://baseballbros.online/game/soccer-masters-euro-2027
 - **Play Soccer Match 3: Free Online Puzzle Game**: https://baseballbros.online/game/soccer-match-3
 - **Soccer Score**: https://baseballbros.online/game/soccer-score
 - **Super Mario Bros: Free Retro Platformer**: https://baseballbros.online/game/super-mario-bros
